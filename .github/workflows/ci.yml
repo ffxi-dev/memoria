@@ -15,7 +15,7 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-      - run: git ls-files -z '*.cpp' '*.h' | xargs -0 -r pipx run --spec clang-format==23.1.5 clang-format --dry-run --Werror
+      - run: git ls-files -z '*.cpp' '*.h' | xargs -0 -r pipx run --spec clang-format==23.1.8 clang-format --dry-run --Werror
 
   core:
     strategy:
